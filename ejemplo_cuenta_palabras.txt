@@ -1,0 +1,3 @@
+El gato come pescado. El perro come carne.
+El gato duerme. El perro juega con el gato.
+Python es útil. Python cuenta palabras bien.
